@@ -1,6 +1,6 @@
-Name: Jeremiah Bwala
-Matric Number: 22CG031843
+Name: Ehima Emmanuel Utomi
+Matric Number: 22CG031852
 Machine Learning Algorithm Used: Random Forest Classifier
 Model persistence method used: Joblib
-Live URL of the hosted application: 
-GitHub repository link: 
+Live URL of the hosted application: https://wine-cultivar-02vq.onrender.com
+GitHub repository link: https://github.com/eehima2202133-dev/wine-cultivar.git
